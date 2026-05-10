@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0" >
+	<siteMapNode url="~/Admin/Dashboard.aspx" title="Home">
+		<siteMapNode url="~/Admin/Dashboard.aspx" title="Dashboard" />
+		<siteMapNode url="~/Admin/ManageUsers.aspx" title="Users" />
+		<siteMapNode url="~/Admin/ManageServices.aspx" title="Services" />
+		<siteMapNode url="~/Admin/ManageAppointments.aspx" title="Appointments" />
+  </siteMapNode>
+</siteMap>

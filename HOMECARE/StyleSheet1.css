@@ -1,0 +1,142 @@
+﻿body {
+}
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #e0e0e0;
+    font-size: 14px;
+}
+.dashboard-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.dashboard-card {
+    width: 260px;
+    background: white;
+    padding: 25px 20px;
+    border-radius: 14px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+    .dashboard-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+    }
+
+    .dashboard-card img {
+        width: 75px;
+        height: 75px;
+        object-fit: contain;
+        margin-bottom: 15px;
+    }
+
+    .dashboard-card h3 {
+        color: #1e5cc8;
+        margin-bottom: 10px;
+    }
+
+    .dashboard-card p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+.dashboard,
+.dashboard * {
+    font-family: Arial, sans-serif;
+}
+
+    .dashboard h2 {
+        color: #163b8f;
+        font-size: 30px;
+        margin-bottom: 18px;
+    }
+
+    .dashboard p {
+        color: #333;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+.dashboard-card,
+.dashboard-card h3,
+.dashboard-card p {
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+}
+
+    .dashboard-card h3 {
+        color: #1e5cc8;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .dashboard-card p {
+        color: #4b5563;
+        font-size: 14px;
+    }
+.appointments-section {
+    min-height: 430px;
+}
+
+    .appointments-section h2 {
+        font-size: 38px;
+        color: #1e5cc8;
+        margin-bottom: 20px;
+    }
+
+.appointment-tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+    .appointment-tabs span {
+        background: #ddd;
+        padding: 10px 35px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    .appointment-tabs .active-tab {
+        background: white;
+        border-bottom: 3px solid #1e5cc8;
+    }
+
+.appointments-table {
+    width: 55%;
+    margin: 0 auto 28px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    font-size: 14px;
+}
+
+    .appointments-table th {
+        background: #e5e7eb;
+        color: #333;
+        font-weight: bold;
+        padding: 12px;
+        border: 1px solid #d6d6d6;
+        text-align: center;
+    }
+
+    .appointments-table td {
+        padding: 13px;
+        border: 1px solid #e0e0e0;
+        text-align: center;
+        color: #333;
+    }
+
+.book-new-btn {
+    margin-top: 10px;
+    min-width: 230px;
+}

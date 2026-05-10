@@ -1,0 +1,44 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.Master.cs" Inherits="HOMECARE.Admin" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>HomeCare Admin</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background: #f4f7fb; color: #1f2937; }
+        .navbar { background: white; padding: 14px 55px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 12px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 1000; }
+        .logo-area { display: flex; align-items: center; gap: 12px; }
+        .logo-img { width: 62px; height: 62px; object-fit: contain; border-radius: 12px; }
+        .logo-text { font-size: 24px; font-weight: bold; color: #1e5cc8; }
+        .nav-links a { margin-left: 20px; text-decoration: none; color: #374151; font-weight: bold; font-size: 15px; }
+        .nav-links a:hover { color: #1e5cc8; }
+        .logout-btn { margin-left: 20px; background: none; border: none; cursor: pointer; font-family: Arial; font-weight: bold; font-size: 15px; color: #374151; }
+        .logout-btn:hover { color: #1e5cc8; }
+        footer { background: #e5e7eb; padding: 18px; text-align: center; color: #4b5563; font-size: 13px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+<form id="form1" runat="server">
+    <div class="navbar">
+        <div class="logo-area">
+            <asp:Image ID="imgLogo" runat="server" ImageUrl="~/homecare logo.jpg" CssClass="logo-img" />
+            <span class="logo-text">HomeCare Admin Panel</span>
+        </div>
+        <div class="nav-links">
+    <a href="AdminHome.aspx">Home</a>
+    <a href="AdminDashboard.aspx">Dashboard</a>
+    <a href="Users.aspx">Users</a>
+    <a href="Services.aspx">Services</a>
+    <a href="Bookings.aspx">Bookings</a>
+    <asp:LinkButton ID="btnLogout" runat="server" CssClass="logout-btn" OnClick="btnLogout_Click">Logout</asp:LinkButton>
+</div>
+    </div>
+
+    <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+
+    <footer>
+        © 2026 HomeCare Appointment System | All Rights Reserved
+    </footer>
+</form>
+</body>
+</html>
